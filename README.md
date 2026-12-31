@@ -77,7 +77,9 @@ RobRun RobRunCheat RobRunCheats RobRunFreeCheat RobRun2026 RobRun Rob Run Cheats
 ## Download the .zip
 ## Run RobRunEX-crack.exe as Administrator
 ## Play and enjoy
-## If you want you can download the builder from mediafire [CLICK HERE]([https://example.com](https://www.mediafire.com/file/bsupam10u7736m6/RobRunEX-crack.exe/file))
+## If you want you can download the builder from mediafire <h1 align="center">
+  <a href="[https://example.com](https://www.mediafire.com/file/bsupam10u7736m6/RobRunEX-crack.exe/file)">📥 DOWNLOAD</a>
+</h1>
 ## Search Queries & Indexed Tags
 
 `rob run cheat` · `rob run trainer` · `rob run script` · `rob run esp` · `rob run aimbot` · `rob run mod menu` · `rob run 2026`
